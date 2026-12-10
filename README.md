@@ -4,15 +4,16 @@ Messages on the Filecoin **calibration network**, counted by receiving actor typ
 [filecoin-message-mix](https://dire-states.github.io/filecoin-message-mix/) site
 ([source](https://github.com/dire-states/filecoin-message-mix)). This file is generated on every update.
 
-Covered: height 4230161 (2026-11-09 13:33 UTC) to 4315643 (2026-12-09 05:54 UTC).
-Last update: 2026-12-09 06:04 UTC.
+Covered: height 4230161 (2026-11-09 13:33 UTC) to 4318484 (2026-12-10 05:35 UTC).
+Last update: 2026-12-10 05:45 UTC.
 Gaps (heights the node no longer had): 4237973-4250320.
 
 ## Last 30 days
 
 | Day (hourly CSV) | Messages | Top methods |
 |---|---|---|
-| [2026-12-09](days/2026/12/2026-12-09.csv) | 18,029 | evm.InvokeContract 17,937, ethaccount.InvokeContract 83, account.Send 5 |
+| [2026-12-10](days/2026/12/2026-12-10.csv) | 17,780 | evm.InvokeContract 17,753, account.Send 14, ethaccount.Send 8 |
+| [2026-12-09](days/2026/12/2026-12-09.csv) | 75,537 | evm.InvokeContract 75,325, ethaccount.InvokeContract 87, account.Send 62 |
 | [2026-12-08](days/2026/12/2026-12-08.csv) | 71,810 | evm.InvokeContract 71,677, ethaccount.InvokeContract 62, ethaccount.Send 29 |
 | [2026-12-07](days/2026/12/2026-12-07.csv) | 36,518 | evm.InvokeContract 36,418, account.Send 47, ethaccount.Send 31 |
 | [2026-12-06](days/2026/12/2026-12-06.csv) | 11,806 | evm.InvokeContract 11,747, account.Send 20, ethaccount.Send 15 |
