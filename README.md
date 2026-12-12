@@ -4,15 +4,16 @@ Messages on the Filecoin **calibration network**, counted by receiving actor typ
 [filecoin-message-mix](https://dire-states.github.io/filecoin-message-mix/) site
 ([source](https://github.com/dire-states/filecoin-message-mix)). This file is generated on every update.
 
-Covered: height 4230161 (2026-11-09 13:33 UTC) to 4321485 (2026-12-11 06:35 UTC).
-Last update: 2026-12-11 06:45 UTC.
+Covered: height 4230161 (2026-11-09 13:33 UTC) to 4324479 (2026-12-12 07:32 UTC).
+Last update: 2026-12-12 07:42 UTC.
 Gaps (heights the node no longer had): 4237973-4250320.
 
 ## Last 30 days
 
 | Day (hourly CSV) | Messages | Top methods |
 |---|---|---|
-| [2026-12-11](days/2026/12/2026-12-11.csv) | 21,491 | evm.InvokeContract 21,482, account.Send 4, miner.SubmitWindowedPoSt 3 |
+| [2026-12-12](days/2026/12/2026-12-12.csv) | 24,963 | evm.InvokeContract 24,935, account.Send 17, ethaccount.Send 7 |
+| [2026-12-11](days/2026/12/2026-12-11.csv) | 79,313 | evm.InvokeContract 79,267, miner.SubmitWindowedPoSt 13, ethaccount.Send 13 |
 | [2026-12-10](days/2026/12/2026-12-10.csv) | 76,472 | evm.InvokeContract 76,296, account.Send 65, ethaccount.Send 48 |
 | [2026-12-09](days/2026/12/2026-12-09.csv) | 75,537 | evm.InvokeContract 75,325, ethaccount.InvokeContract 87, account.Send 62 |
 | [2026-12-08](days/2026/12/2026-12-08.csv) | 71,810 | evm.InvokeContract 71,677, ethaccount.InvokeContract 62, ethaccount.Send 29 |
@@ -41,7 +42,6 @@ Gaps (heights the node no longer had): 4237973-4250320.
 | [2026-11-12](days/2026/11/2026-11-12.csv) | 32,698 | evm.InvokeContract 32,689, account.Send 5, miner.SubmitWindowedPoSt 4 |
 | [2026-11-11](days/2026/11/2026-11-11.csv) | 118,269 | evm.InvokeContract 118,168, account.Send 39, ethaccount.Send 17 |
 | [2026-11-10](days/2026/11/2026-11-10.csv) | 118,689 | evm.InvokeContract 118,393, ethaccount.InvokeContract 152, ethaccount.Send 47 |
-| [2026-11-09](days/2026/11/2026-11-09.csv) | 50,332 | evm.InvokeContract 50,296, account.Send 16, ethaccount.Send 12 |
 
 Months: [2026-12](days/2026/12) · [2026-11](days/2026/11)
 
