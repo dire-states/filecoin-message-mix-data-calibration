@@ -4,15 +4,16 @@ Messages on the Filecoin **calibration network**, counted by receiving actor typ
 [filecoin-message-mix](https://dire-states.github.io/filecoin-message-mix/) site
 ([source](https://github.com/dire-states/filecoin-message-mix)). This file is generated on every update.
 
-Covered: height 4230161 (2026-11-09 13:33 UTC) to 4330044 (2026-12-14 05:55 UTC).
-Last update: 2026-12-14 06:05 UTC.
+Covered: height 4230161 (2026-11-09 13:33 UTC) to 4332867 (2026-12-15 05:26 UTC).
+Last update: 2026-12-15 05:36 UTC.
 Gaps (heights the node no longer had): 4237973-4250320.
 
 ## Last 30 days
 
 | Day (hourly CSV) | Messages | Top methods |
 |---|---|---|
-| [2026-12-14](days/2026/12/2026-12-14.csv) | 18,974 | evm.InvokeContract 18,954, account.Send 9, ethaccount.Send 6 |
+| [2026-12-15](days/2026/12/2026-12-15.csv) | 18,309 | evm.InvokeContract 18,217, ethaccount.InvokeContract 84, miner.SubmitWindowedPoSt 3 |
+| [2026-12-14](days/2026/12/2026-12-14.csv) | 77,118 | evm.InvokeContract 76,979, placeholder.InvokeContract 64, account.Send 22 |
 | [2026-12-13](days/2026/12/2026-12-13.csv) | 77,085 | evm.InvokeContract 77,031, ethaccount.Send 16, account.Send 14 |
 | [2026-12-12](days/2026/12/2026-12-12.csv) | 77,648 | evm.InvokeContract 77,510, account.Send 69, ethaccount.Send 44 |
 | [2026-12-11](days/2026/12/2026-12-11.csv) | 79,313 | evm.InvokeContract 79,267, ethaccount.Send 13, miner.SubmitWindowedPoSt 13 |
@@ -41,7 +42,6 @@ Gaps (heights the node no longer had): 4237973-4250320.
 | [2026-11-18](days/2026/11/2026-11-18.csv) | 84,698 | evm.InvokeContract 84,536, account.Send 85, ethaccount.Send 27 |
 | [2026-11-17](days/2026/11/2026-11-17.csv) | 82,200 | evm.InvokeContract 82,049, account.Send 58, ethaccount.Send 37 |
 | [2026-11-16](days/2026/11/2026-11-16.csv) | 36,309 | evm.InvokeContract 36,168, ethaccount.Send 60, account.Send 53 |
-| [2026-11-12](days/2026/11/2026-11-12.csv) | 32,698 | evm.InvokeContract 32,689, account.Send 5, miner.SubmitWindowedPoSt 4 |
 
 Months: [2026-12](days/2026/12) · [2026-11](days/2026/11)
 
