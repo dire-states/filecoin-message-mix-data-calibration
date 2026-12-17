@@ -4,15 +4,16 @@ Messages on the Filecoin **calibration network**, counted by receiving actor typ
 [filecoin-message-mix](https://dire-states.github.io/filecoin-message-mix/) site
 ([source](https://github.com/dire-states/filecoin-message-mix)). This file is generated on every update.
 
-Covered: height 4230161 (2026-11-09 13:33 UTC) to 4335854 (2026-12-16 06:20 UTC).
-Last update: 2026-12-16 06:30 UTC.
+Covered: height 4230161 (2026-11-09 13:33 UTC) to 4338702 (2026-12-17 06:04 UTC).
+Last update: 2026-12-17 06:14 UTC.
 Gaps (heights the node no longer had): 4237973-4250320.
 
 ## Last 30 days
 
 | Day (hourly CSV) | Messages | Top methods |
 |---|---|---|
-| [2026-12-16](days/2026/12/2026-12-16.csv) | 21,758 | evm.InvokeContract 21,734, account.Send 14, miner.SubmitWindowedPoSt 3 |
+| [2026-12-17](days/2026/12/2026-12-17.csv) | 20,416 | evm.InvokeContract 20,361, eam.CreateExternal 21, account.Send 17 |
+| [2026-12-16](days/2026/12/2026-12-16.csv) | 80,278 | evm.InvokeContract 80,207, account.Send 25, ethaccount.Send 21 |
 | [2026-12-15](days/2026/12/2026-12-15.csv) | 80,964 | evm.InvokeContract 80,750, ethaccount.InvokeContract 133, account.Send 25 |
 | [2026-12-14](days/2026/12/2026-12-14.csv) | 77,118 | evm.InvokeContract 76,979, placeholder.InvokeContract 64, account.Send 22 |
 | [2026-12-13](days/2026/12/2026-12-13.csv) | 77,085 | evm.InvokeContract 77,031, ethaccount.Send 16, account.Send 14 |
@@ -41,7 +42,6 @@ Gaps (heights the node no longer had): 4237973-4250320.
 | [2026-11-20](days/2026/11/2026-11-20.csv) | 87,282 | evm.InvokeContract 87,103, account.Send 73, ethaccount.Send 47 |
 | [2026-11-19](days/2026/11/2026-11-19.csv) | 86,919 | evm.InvokeContract 86,667, account.Send 92, ethaccount.InvokeContract 79 |
 | [2026-11-18](days/2026/11/2026-11-18.csv) | 84,698 | evm.InvokeContract 84,536, account.Send 85, ethaccount.Send 27 |
-| [2026-11-17](days/2026/11/2026-11-17.csv) | 82,200 | evm.InvokeContract 82,049, account.Send 58, ethaccount.Send 37 |
 
 Months: [2026-12](days/2026/12) · [2026-11](days/2026/11)
 
