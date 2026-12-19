@@ -1,0 +1,16 @@
+hour,actor,method,messages
+2026-12-19T00:00Z,evm,InvokeContract,3861
+2026-12-19T01:00Z,account,Send,3
+2026-12-19T01:00Z,evm,InvokeContract,3113
+2026-12-19T01:00Z,miner,SubmitWindowedPoSt,1
+2026-12-19T02:00Z,account,Send,1
+2026-12-19T02:00Z,evm,InvokeContract,3862
+2026-12-19T02:00Z,miner,SubmitWindowedPoSt,1
+2026-12-19T02:00Z,placeholder,InvokeContract,1
+2026-12-19T03:00Z,evm,InvokeContract,3040
+2026-12-19T03:00Z,placeholder,InvokeContract,1
+2026-12-19T04:00Z,evm,InvokeContract,3857
+2026-12-19T04:00Z,miner,SubmitWindowedPoSt,1
+2026-12-19T05:00Z,evm,InvokeContract,3084
+2026-12-19T06:00Z,evm,InvokeContract,3799
+2026-12-19T07:00Z,evm,InvokeContract,1400
