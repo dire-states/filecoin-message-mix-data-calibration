@@ -320,7 +320,14 @@ date,actor,method,messages
 2026-12-18,miner,SubmitWindowedPoSt,13
 2026-12-18,placeholder,InvokeContract,2
 2026-12-18,reward,Claim,1
-2026-12-19,account,Send,4
-2026-12-19,evm,InvokeContract,26016
-2026-12-19,miner,SubmitWindowedPoSt,3
+2026-12-19,account,Send,10
+2026-12-19,ethaccount,InvokeContract,27
+2026-12-19,ethaccount,Send,13
+2026-12-19,evm,InvokeContract,83336
+2026-12-19,miner,SubmitWindowedPoSt,13
 2026-12-19,placeholder,InvokeContract,2
+2026-12-20,account,Send,4
+2026-12-20,evm,InvokeContract,27613
+2026-12-20,miner,SubmitWindowedPoSt,3
+2026-12-20,placeholder,InvokeContract,2
+2026-12-20,reward,Claim,1
