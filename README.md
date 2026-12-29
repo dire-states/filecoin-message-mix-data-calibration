@@ -4,15 +4,16 @@ Messages on the Filecoin **calibration network**, counted by receiving actor typ
 [filecoin-message-mix](https://dire-states.github.io/filecoin-message-mix/) site
 ([source](https://github.com/dire-states/filecoin-message-mix)). This file is generated on every update.
 
-Covered: height 4230161 (2026-11-09 13:33 UTC) to 4370617 (2026-12-28 08:01 UTC).
-Last update: 2026-12-28 08:11 UTC.
+Covered: height 4230161 (2026-11-09 13:33 UTC) to 4373496 (2026-12-29 08:01 UTC).
+Last update: 2026-12-29 08:11 UTC.
 Gaps (heights the node no longer had): 4237973-4250320.
 
 ## Last 30 days
 
 | Day (hourly CSV) | Messages | Top methods |
 |---|---|---|
-| [2026-12-28](days/2026/12/2026-12-28.csv) | 29,326 | evm.InvokeContract 29,313, account.Send 4, miner.SubmitWindowedPoSt 3 |
+| [2026-12-29](days/2026/12/2026-12-29.csv) | 29,476 | evm.InvokeContract 29,467, account.Send 4, miner.SubmitWindowedPoSt 3 |
+| [2026-12-28](days/2026/12/2026-12-28.csv) | 88,411 | evm.InvokeContract 88,319, eam.CreateExternal 46, ethaccount.Send 14 |
 | [2026-12-27](days/2026/12/2026-12-27.csv) | 86,755 | evm.InvokeContract 86,708, account.Send 14, miner.SubmitWindowedPoSt 12 |
 | [2026-12-26](days/2026/12/2026-12-26.csv) | 86,750 | evm.InvokeContract 86,653, account.Send 43, multisig.Propose 17 |
 | [2026-12-25](days/2026/12/2026-12-25.csv) | 86,208 | evm.InvokeContract 86,158, ethaccount.Send 12, miner.SubmitWindowedPoSt 12 |
@@ -41,7 +42,6 @@ Gaps (heights the node no longer had): 4237973-4250320.
 | [2026-12-02](days/2026/12/2026-12-02.csv) | 13,947 | evm.InvokeContract 13,857, account.Send 35, ethaccount.Send 23 |
 | [2026-12-01](days/2026/12/2026-12-01.csv) | 15,737 | evm.InvokeContract 15,666, account.Send 38, miner.SubmitWindowedPoSt 14 |
 | [2026-11-30](days/2026/11/2026-11-30.csv) | 82,332 | evm.InvokeContract 82,234, ethaccount.Send 39, account.Send 36 |
-| [2026-11-29](days/2026/11/2026-11-29.csv) | 81,816 | evm.InvokeContract 81,725, account.Send 27, ethaccount.Send 23 |
 
 Months: [2026-12](days/2026/12) · [2026-11](days/2026/11)
 
