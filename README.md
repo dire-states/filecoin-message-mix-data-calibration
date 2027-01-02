@@ -4,16 +4,17 @@ Messages on the Filecoin **calibration network**, counted by receiving actor typ
 [filecoin-message-mix](https://dire-states.github.io/filecoin-message-mix/) site
 ([source](https://github.com/dire-states/filecoin-message-mix)). This file is generated on every update.
 
-Covered: height 4230161 (2026-11-09 13:33 UTC) to 4382141 (2027-01-01 08:03 UTC).
-Last update: 2027-01-01 08:13 UTC.
+Covered: height 4230161 (2026-11-09 13:33 UTC) to 4384976 (2027-01-02 07:41 UTC).
+Last update: 2027-01-02 07:51 UTC.
 Gaps (heights the node no longer had): 4237973-4250320, 4376258-4376939.
 
 ## Last 30 days
 
 | Day (hourly CSV) | Messages | Top methods |
 |---|---|---|
-| [2027-01-01](days/2027/01/2027-01-01.csv) | 34,075 | evm.InvokeContract 34,059, placeholder.InvokeContract 7, account.Send 4 |
-| [2026-12-31](days/2026/12/2026-12-31.csv) | 101,117 | evm.InvokeContract 101,067, ethaccount.Send 21, miner.SubmitWindowedPoSt 13 |
+| [2027-01-02](days/2027/01/2027-01-02.csv) | 32,374 | evm.InvokeContract 32,368, miner.SubmitWindowedPoSt 3, account.Send 1 |
+| [2027-01-01](days/2027/01/2027-01-01.csv) | 101,287 | evm.InvokeContract 101,241, miner.SubmitWindowedPoSt 13, ethaccount.Send 12 |
+| [2026-12-31](days/2026/12/2026-12-31.csv) | 101,117 | evm.InvokeContract 101,067, ethaccount.Send 21, account.Send 13 |
 | [2026-12-30](days/2026/12/2026-12-30.csv) | 71,814 | evm.InvokeContract 71,785, miner.SubmitWindowedPoSt 7, account.Send 6 |
 | [2026-12-29](days/2026/12/2026-12-29.csv) | 88,557 | evm.InvokeContract 88,501, account.Send 20, miner.SubmitWindowedPoSt 13 |
 | [2026-12-28](days/2026/12/2026-12-28.csv) | 88,411 | evm.InvokeContract 88,319, eam.CreateExternal 46, ethaccount.Send 14 |
@@ -41,7 +42,6 @@ Gaps (heights the node no longer had): 4237973-4250320, 4376258-4376939.
 | [2026-12-06](days/2026/12/2026-12-06.csv) | 11,806 | evm.InvokeContract 11,747, account.Send 20, ethaccount.Send 15 |
 | [2026-12-05](days/2026/12/2026-12-05.csv) | 12,200 | evm.InvokeContract 12,120, account.Send 31, ethaccount.Send 21 |
 | [2026-12-04](days/2026/12/2026-12-04.csv) | 16,157 | evm.InvokeContract 16,023, account.Send 70, ethaccount.Send 42 |
-| [2026-12-03](days/2026/12/2026-12-03.csv) | 13,881 | evm.InvokeContract 13,738, account.Send 75, ethaccount.Send 42 |
 
 Months: [2027-01](days/2027/01) · [2026-12](days/2026/12) · [2026-11](days/2026/11)
 
